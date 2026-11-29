@@ -104,6 +104,17 @@ what did i do? (with the help of AI)
 
 ----
 
+#### previous trials
+
+old ground height
+<img width="363" height="359" alt="image" src="https://github.com/user-attachments/assets/a13d072e-b985-40c0-a619-8712c58fa6f6" />
+
+before locator order was fixed = locator 16 was second to the last 
+<img width="407" height="290" alt="image" src="https://github.com/user-attachments/assets/48fed2bf-0a61-4298-aaec-cdb0c7230690" />
+
+
+----
+
 #### Next steps 
 
 <img width="402" height="346" alt="image" src="https://github.com/user-attachments/assets/778479c6-7538-4483-ba22-b5053767873f" />
