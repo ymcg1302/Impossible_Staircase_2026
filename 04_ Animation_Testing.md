@@ -22,5 +22,6 @@ what did i do? (with the help of AI)
     *  updated the for loop to loop through the locator positions to follow the up and down path
     *  updated the bounce height, ground height, and ball radius to better reflect the change in the ball's position
 * Lastly, I did a test angle and camera zoom in for the final output
-* If this is alright, I will refine it to skip more steps to fit it with in the 240 time frame
+* If this is alright, I will refine it to skip more steps to fit it with in the 240 frames time frame, fix the clipping and change in direction at the corners. 
 
+<img width="538" height="322" alt="image" src="https://github.com/user-attachments/assets/006b5924-b7cc-4189-ab92-1102cc7b2712" />
