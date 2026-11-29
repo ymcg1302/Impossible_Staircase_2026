@@ -112,6 +112,8 @@ old ground height
 before locator order was fixed = locator 16 was second to the last 
 <img width="407" height="290" alt="image" src="https://github.com/user-attachments/assets/48fed2bf-0a61-4298-aaec-cdb0c7230690" />
 
+testing the response to the y heights before locators were put in
+<img width="853" height="533" alt="image" src="https://github.com/user-attachments/assets/dea486fc-3e96-40e5-b40f-26fcec705f04" />
 
 ----
 
