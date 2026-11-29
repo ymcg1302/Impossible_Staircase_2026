@@ -3,6 +3,10 @@
 
 [Brightspace Guides](https://brightspace.bournemouth.ac.uk/d2l/le/lessons/675125/topics/2520788)
 
+final code: 
+
+loop code testing folder in Github: 
+
 Input the animation references you gathered from class, 
 their different functions and purposes, 
 how they are separated,
