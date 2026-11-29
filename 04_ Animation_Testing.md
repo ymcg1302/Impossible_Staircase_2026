@@ -3,9 +3,9 @@
 
 [Brightspace Guides](https://brightspace.bournemouth.ac.uk/d2l/le/lessons/675125/topics/2520788)
 
-final code: 
+[final code](https://github.com/ymcg1302/Impossible_Staircase_2026/blob/main/loop_code/ball_basic_loop_06.py)
 
-loop code testing folder in Github: 
+[loop code testing folder in Github](https://github.com/ymcg1302/Impossible_Staircase_2026/tree/main/loop_code)
 
 Input the animation references you gathered from class, 
 their different functions and purposes, 
