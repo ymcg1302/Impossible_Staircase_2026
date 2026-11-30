@@ -129,6 +129,13 @@ testing the response to the y heights before locators were put in (+ the linear 
 
 #### Next steps 
 
+- [X] Stage 1: Staircase Generation
+- [X] Stage 2: Camera Angle and Initial Scene Setup
+- [X] Stage 3: Ai Toon Shader Test and Initial Lighting Test
+- [X] Stage 4: Bouncing Ball Animation Test
+- [ ] Stage 5: Animation and Scene Refinement
+- [ ] Stage 6: Render and Documentation
+
 <img width="402" height="346" alt="image" src="https://github.com/user-attachments/assets/778479c6-7538-4483-ba22-b5053767873f" />
 
 <img width="397" height="319" alt="image" src="https://github.com/user-attachments/assets/0040e285-3698-4907-a230-b49012f09c01" />
