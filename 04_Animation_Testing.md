@@ -140,9 +140,11 @@ testing the response to the y heights before locators were put in (+ the linear 
 
 30/11/26
 
-* increase hangtime
+* increase hangtime = using weighted tangents
 * reduce amount of steps
-* squash and stretch next 
+* squash and stretch next
+
+<img width="652" height="416" alt="image" src="https://github.com/user-attachments/assets/d58aa9a6-ec08-4bd6-b0ea-af57d88a22b3" />
 
 <img width="402" height="346" alt="image" src="https://github.com/user-attachments/assets/778479c6-7538-4483-ba22-b5053767873f" />
 
