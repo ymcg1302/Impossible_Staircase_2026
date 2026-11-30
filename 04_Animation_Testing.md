@@ -136,6 +136,14 @@ testing the response to the y heights before locators were put in (+ the linear 
 - [ ] Stage 5: Animation and Scene Refinement
 - [ ] Stage 6: Render and Documentation
 
+<ins>**Feedback from Ari**</ins>
+
+30/11/26
+
+* increase hangtime
+* reduce amount of steps
+* squash and stretch next 
+
 <img width="402" height="346" alt="image" src="https://github.com/user-attachments/assets/778479c6-7538-4483-ba22-b5053767873f" />
 
 <img width="397" height="319" alt="image" src="https://github.com/user-attachments/assets/0040e285-3698-4907-a230-b49012f09c01" />
