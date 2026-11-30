@@ -140,7 +140,7 @@ testing the response to the y heights before locators were put in (+ the linear 
 
 30/11/26
 
-* increase hangtime = using weighted tangents
+* increase hangtime = for a softer peak, using weighted tangents
 * reduce amount of steps
 * squash and stretch next
 
