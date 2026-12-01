@@ -6,7 +6,7 @@ Use generated motion as blocking.
 
 Hand-adjust:
 - [X] corner transitions
-- [X] contact positions = final frames as of 01/12 = 204 frames, 
+- [X] contact positions = final frames as of 01/12 = 204 frames [current progress](https://github.com/ymcg1302/Impossible_Staircase_2026/blob/main/timing_spacing_code/ball_staircase_step_fix_manual_03.py)
 - [ ] hangtime
 - [ ] squash & stretch
 - [ ] final timing
