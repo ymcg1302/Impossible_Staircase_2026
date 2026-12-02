@@ -8,8 +8,8 @@ Hand-adjust:
 - [X] corner transitions
 - [X] contact positions = final frames as of 01/12 = 204 frames [current progress](https://github.com/ymcg1302/Impossible_Staircase_2026/blob/main/timing_spacing_code/ball_staircase_step_fix_manual_03.py)
 - [X] hangtime = 12:20 pm, 02/12
-- [ ] squash & stretch
-- [ ] final timing
+- [X] squash & stretch = 14:43 pm, 02/12
+- [X] final timing = 02/12
 
 ---
 [AI Chat](https://copilot.cloud.microsoft/chat/share/eyJzaGFyZUlkIjoiYzVlMGIwYjEtZTZjOS00ZGY0LWEyM2ItYzYyNzNhMTMzOWJmIiwiY29udmVyc2F0aW9uSWQiOiJmYjhlOGIxMy1kMTlhLTQzZjctYmM1Yi0wYWQ0MmQxNWJhMDQifQ%3D%3D)
@@ -37,3 +37,7 @@ Hand-adjust:
 <img width="261" height="374" alt="image" src="https://github.com/user-attachments/assets/59311853-c4c6-449e-8b7a-7474c6ecc1d6" />
 
 <img width="377" height="322" alt="image" src="https://github.com/user-attachments/assets/66e13f0d-0281-4f05-ad35-aeb57150f331" />
+
+----
+
+scene setup = after animation approval
