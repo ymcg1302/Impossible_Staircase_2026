@@ -30,3 +30,5 @@ Hand-adjust:
 
 #### after looping, before squash and stretch
 
+<img width="557" height="293" alt="image" src="https://github.com/user-attachments/assets/c4188f2d-dd39-4124-ba29-686d6395b643" />
+
