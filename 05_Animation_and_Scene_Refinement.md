@@ -32,3 +32,7 @@ Hand-adjust:
 
 <img width="557" height="293" alt="image" src="https://github.com/user-attachments/assets/c4188f2d-dd39-4124-ba29-686d6395b643" />
 
+<img width="367" height="167" alt="image" src="https://github.com/user-attachments/assets/ffa82a3c-f2c2-437a-9840-4fdbd05a225f" />
+
+<img width="261" height="374" alt="image" src="https://github.com/user-attachments/assets/59311853-c4c6-449e-8b7a-7474c6ecc1d6" />
+
