@@ -13,3 +13,5 @@ Hand-adjust:
 
 ---
 [AI Chat](https://copilot.cloud.microsoft/chat/share/eyJzaGFyZUlkIjoiYzVlMGIwYjEtZTZjOS00ZGY0LWEyM2ItYzYyNzNhMTMzOWJmIiwiY29udmVyc2F0aW9uSWQiOiJmYjhlOGIxMy1kMTlhLTQzZjctYmM1Yi0wYWQ0MmQxNWJhMDQifQ%3D%3D)
+
+#### Weighted Tangents
