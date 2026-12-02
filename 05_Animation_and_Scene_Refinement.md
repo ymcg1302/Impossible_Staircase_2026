@@ -46,7 +46,11 @@ Hand-adjust:
 - [Helpful Ref 2](https://youtu.be/r1sKNfnPpTk?si=54JJMfkJPA8EEdP2)
 - [Animator's Survival Kit](https://archive.org/details/TheAnimatorsSurvivalKitRichardWilliams/page/n99/mode/1up)
 
+15:40 pm, 02/12, overall pattern of appeal established, next steps for the ending bounce and remaining in-between bounces = next session
+
 <img width="388" height="314" alt="image" src="https://github.com/user-attachments/assets/07cdd3fa-2df3-4836-b4b9-30fc44ff8fb1" />
+
+<img width="691" height="395" alt="image" src="https://github.com/user-attachments/assets/055447ba-05ae-4553-abc4-d65494d8f7d1" />
 
 
 ----
