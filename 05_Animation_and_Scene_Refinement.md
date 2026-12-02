@@ -38,6 +38,17 @@ Hand-adjust:
 
 <img width="377" height="322" alt="image" src="https://github.com/user-attachments/assets/66e13f0d-0281-4f05-ad35-aeb57150f331" />
 
+---
+
+#### squash and stretch
+
+- [Helpful Ref 1](https://youtu.be/0LaEp94vA1s?si=QMzn9ARnzOmYIltS)
+- [Helpful Ref 2](https://youtu.be/r1sKNfnPpTk?si=54JJMfkJPA8EEdP2)
+- [Animator's Survival Kit](https://archive.org/details/TheAnimatorsSurvivalKitRichardWilliams/page/n99/mode/1up)
+
+<img width="388" height="314" alt="image" src="https://github.com/user-attachments/assets/07cdd3fa-2df3-4836-b4b9-30fc44ff8fb1" />
+
+
 ----
 
 scene setup = after animation approval
