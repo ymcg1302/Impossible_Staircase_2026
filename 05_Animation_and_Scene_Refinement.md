@@ -24,6 +24,9 @@ Hand-adjust:
 
 <img width="500" height="251" alt="image" src="https://github.com/user-attachments/assets/a29bf3a9-ea63-45a0-9e6f-f73ce0166683" />
 
-#### after broken landing tangents
+#### after broken landing tangents, before looping
 
 <img width="680" height="242" alt="image" src="https://github.com/user-attachments/assets/f09e4355-5602-4c21-9147-efc76acb22dc" />
+
+#### after looping, before squash and stretch
+
