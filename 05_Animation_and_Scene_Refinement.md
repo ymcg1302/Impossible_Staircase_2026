@@ -20,6 +20,10 @@ Hand-adjust:
 
 <img width="659" height="309" alt="image" src="https://github.com/user-attachments/assets/531f8366-18d0-4eaa-a042-959dbaa84fc0" />
 
-#### after
+#### after weighted tangents, before broken landing tangents
 
 <img width="500" height="251" alt="image" src="https://github.com/user-attachments/assets/a29bf3a9-ea63-45a0-9e6f-f73ce0166683" />
+
+#### after broken landing tangents
+
+<img width="680" height="242" alt="image" src="https://github.com/user-attachments/assets/f09e4355-5602-4c21-9147-efc76acb22dc" />
