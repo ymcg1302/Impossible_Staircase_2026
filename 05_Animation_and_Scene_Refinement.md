@@ -57,7 +57,9 @@ Hand-adjust:
 
 ----
 
-scene setup = after animation approval
+#### scene setup = after animation approval
+
+[AI Chat](https://copilot.cloud.microsoft/chat/share/eyJzaGFyZUlkIjoiOWZkZDU2YTktNjA5Ny00MmU3LWI2YjEtYzcyZmNjMzEzNjA5IiwiY29udmVyc2F0aW9uSWQiOiIxOTQ4MjkwNS1lMDAwLTQwOTctODhmMi1iNjVjMDQwNTFhYjkifQ%3D%3D)
 
 <img width="347" height="199" alt="image" src="https://github.com/user-attachments/assets/99dab94e-43ec-488e-be05-0ae7537df0ac" />
 
