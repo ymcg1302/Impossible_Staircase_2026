@@ -58,3 +58,6 @@ Hand-adjust:
 ----
 
 scene setup = after animation approval
+
+<img width="347" height="199" alt="image" src="https://github.com/user-attachments/assets/99dab94e-43ec-488e-be05-0ae7537df0ac" />
+
