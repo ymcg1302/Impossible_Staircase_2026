@@ -67,3 +67,10 @@ scene setup = after animation approval
 
 <img width="336" height="274" alt="image" src="https://github.com/user-attachments/assets/879dd8a2-85ee-45bc-8665-01b77437b3c1" />
 
+<img width="782" height="467" alt="image" src="https://github.com/user-attachments/assets/d3cb811f-92e6-49b3-a07d-8ecdc08a6a73" />
+
+<img width="521" height="277" alt="image" src="https://github.com/user-attachments/assets/00e3b4ff-f791-4514-9361-61b4bbc2bfd1" />
+
+
+<img width="476" height="271" alt="image" src="https://github.com/user-attachments/assets/20f42f67-b272-4f42-89ef-8b5056f14d3d" />
+
