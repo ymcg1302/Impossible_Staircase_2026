@@ -79,3 +79,6 @@ Hand-adjust:
 <img width="960" height="540" alt="test_04" src="https://github.com/user-attachments/assets/c2cf9ef5-57f4-418a-a954-b58ea3f02649" />
 
 <img width="1399" height="791" alt="image" src="https://github.com/user-attachments/assets/f4702b59-c6e8-45dc-a53d-df32b25f3f90" />
+
+<img width="1381" height="771" alt="image" src="https://github.com/user-attachments/assets/ba1117bf-6a80-4c95-859b-a8a3851e36ca" />
+
