@@ -82,3 +82,5 @@ Hand-adjust:
 
 <img width="1381" height="771" alt="image" src="https://github.com/user-attachments/assets/ba1117bf-6a80-4c95-859b-a8a3851e36ca" />
 
+<img width="1405" height="782" alt="image" src="https://github.com/user-attachments/assets/723a9867-544d-40d5-a9a8-652a726abe08" />
+
