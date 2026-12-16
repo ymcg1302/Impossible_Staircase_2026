@@ -3,6 +3,8 @@
 
 ## feedback and external marking thoughts 
 
+[AI](https://share.gemini.google/1IcjXhGpO3Dl)
+
 <img width="1000" height="410" alt="image" src="https://github.com/user-attachments/assets/0c2cfa0c-ab4a-43ed-9f25-a953ef264aec" />
 <img width="1248" height="800" alt="image" src="https://github.com/user-attachments/assets/c1f3b0fe-9e5b-497d-8a58-be8995fc1db4" />
 <img width="830" height="689" alt="image" src="https://github.com/user-attachments/assets/6076505a-d4d7-4608-9a4c-cc008687b298" />
@@ -11,3 +13,23 @@
 <img width="506" height="291" alt="image" src="https://github.com/user-attachments/assets/c1a44e50-9590-485f-91da-82cff8c1f235" />
 <img width="1066" height="596" alt="image" src="https://github.com/user-attachments/assets/ba036783-fb13-46f8-ad20-7ed14801bf48" />
 <img width="1003" height="581" alt="image" src="https://github.com/user-attachments/assets/ce4e40d2-a8aa-403e-b94f-59787b939f06" />
+
+---
+
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/013d9e00-c9cd-43f2-a934-857c80b2140c" />
+
+#### References
+* [Light Linking](https://youtu.be/BR0THwnEsHw?si=7-0Kq3pQKIdCbyq2)
+* [Light Linking 2](https://youtu.be/gjvOuNoOH_0?si=YVtvqZLdn9jv_k06)
+* [Aim constrains](https://youtu.be/NoR_aQeCSWM?si=dixJODXBwtgxnBcg)
+* [Aim Constrains 2](https://youtu.be/_gqhZC9VfIM?si=317qm5pNnwd-1Iao)
+* [Maya Docs](https://help.autodesk.com/view/MAYAUL/2025/ENU/?guid=GUID-C5C1C1B9-2132-4489-9F09-2C3A8B1AEB4C)
+* [Maya Docs 2](https://help.autodesk.com/view/MAYAUL/2022/ENU/?guid=GUID-604555C2-9853-46F7-A4DF-9908F8B75B25)
+
+----
+
+#### Final Feedback
+
+* final animation
+* animate the background if possible
+* explain the reasoning behind the structure choice and not just that you didn't explore it. mention why you 
