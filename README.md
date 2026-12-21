@@ -16,7 +16,7 @@ Student ID: 5700252
 | [03_Feedback_Next_stage](03_Feedback_Next_stage.md) | Initial feedback from Ari, Guidance Required |
 | [04_Animation_Testing](04_Animation_Testing.md) | Initial animation testing, feedback from Ari  |
 | [05 Animation and Scene Refinement](05_Animation_and_Scene_Refinement.md) | Final animation testing, visual scene setup |
-| [06_Scene_Refinement_Animation_Finalizing](06_Scene_Refinement_Animation%20Finalizing.md) | Final animation testing, visual scene setup |
+| [06_Scene_Refinement_Animation_Finalizing](06_Scene_Refinement_Animation_Finalizing.md) | Final animation testing, visual scene setup |
 
 ---
 
