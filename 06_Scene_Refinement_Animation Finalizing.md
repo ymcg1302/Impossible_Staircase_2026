@@ -35,5 +35,5 @@
 #### Final Feedback
 
 * final animation = adjusting the ball's position on the lower half of the staircase so that it looks like it is sitting on top of the step 
-* animate the background if possible =  stretch goal, possible extension for future projects
+* Animate the background, animate the pieces as the camera rotates,  stretch goal, possible extension for future projects
 * explain the reasoning behind the structure choice = did not want to add unnecessary complexity and wanted to keep the original illusion intact 
